@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Quasar build files
+.quasar/
+node_modules/
+
+# Environment
+.env*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Production build
+/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
